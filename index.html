@@ -1,19 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Openeer – simple online tools.">
+
+    <title>openeer.eu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100dvh;
+            background: #101318;
+            color: #f4f4f5;
+            font-family: system-ui, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        main {
+            width: 100%;
+            max-width: 420px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 36px;
+        }
+
+        h1 {
+            font-size: 44px;
+            font-weight: 650;
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        h1 span {
+            color: #829cff;
+        }
+
+        header p {
+            color: #9ca3af;
+            font-size: 15px;
+            margin-top: 8px;
+        }
+
+        .app {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px;
+            margin-bottom: 14px;
+            background: #1c212b;
+            border: 1px solid #343b48;
+            border-radius: 14px;
+            text-decoration: none;
+            color: inherit;
+            transition: 0.2s ease;
+        }
+
+        .app:hover {
+            background: #262e3c;
+            border-color: #829cff;
+            transform: translateY(-2px);
+        }
+
+        .app:focus-visible {
+            outline: 2px solid #829cff;
+            outline-offset: 4px;
+        }
+
+        .app-icon {
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            background: #293344;
+            font-size: 25px;
+        }
+
+        .app-text {
+            flex: 1;
+        }
+
+        .app-name {
+            font-size: 19px;
+            font-weight: 600;
+        }
+
+        .app-description {
+            color: #a0a9b8;
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        .arrow {
+            color: #9ca3af;
+            font-size: 22px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 36px;
+            color: #747e8e;
+            font-size: 12px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .app {
+                transition: none;
+            }
+
+            .app:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
 <body>
-  <h1>Redirecting...</h1>
+    <main>
+
+        <header>
+            <h1>openeer<span>.eu</span></h1>
+            <p>Simple tools. Open to everyone.</p>
+        </header>
+
+        <a class="app"
+           href="https://movienite.openeer.eu/">
+
+            <div class="app-icon">🎬</div>
+
+            <div class="app-text">
+                <div class="app-name">MovieNite</div>
+                <div class="app-description">
+                    Find your next movie
+                </div>
+            </div>
+
+            <div class="arrow">↗</div>
+        </a>
+
+        <a class="app"
+           href="https://abroadinfo.openeer.eu/">
+
+            <div class="app-icon">🌐</div>
+
+            <div class="app-text">
+                <div class="app-name">AbroadInfo</div>
+                <div class="app-description">
+                    Explore information across borders
+                </div>
+            </div>
+
+            <div class="arrow">↗</div>
+        </a>
+
+        <a class="app"
+           href="https://denni-nocni.openeer.eu/">
+
+            <div class="app-icon">🌗</div>
+
+            <div class="app-text">
+                <div class="app-name">Denní–noční</div>
+                <div class="app-description">
+                    Day and night
+                </div>
+            </div>
+
+            <div class="arrow">↗</div>
+        </a>
+
+        <footer>
+            &copy; 2026 openeer.eu
+        </footer>
+
+    </main>
 </body>
-
-<script>
-//  alert("Redirecting...");
-const routes = {
-  "myApp": "https://script.google.com/macros/s/XXXX/exec",
-  "yt": "https://youtube.com"
-};
-
-const path = location.pathname.replace("/", "");
-
-if (routes[path]) {
-  location.href = routes[path];
-} else {
-  document.body.innerHTML = "Not foundxy";
-}
-</script>
+</html>
